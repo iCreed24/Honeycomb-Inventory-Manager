@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+databases[postgressql]
+asyncpg
+pydantic
+alembic
+psycopg2-binary
+pandas
+scikit-learn
+pytest
